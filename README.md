@@ -13,7 +13,7 @@ of high-frequency, low-value activity that only becomes viable on Base.
 
 ## Live Demo
 
-**▶ https://<github-username>.github.io/baserelay-agent/**
+**▶ https://koceeyoo.github.io/baserelay-agent/**
 
 Open it and you immediately see:
 - A **live feed of real transactions** read from the `AgentSettlement` contract's `TaskExecuted`
@@ -29,9 +29,9 @@ Open it and you immediately see:
 
 | | |
 |---|---|
-| Contract | `DEPLOYMENT_ADDRESS` |
-| Explorer | https://sepolia.basescan.org/address/DEPLOYMENT_ADDRESS |
-| Deploy tx | `DEPLOY_TX_HASH` |
+| Contract | `0xe5583d29442C32b286BA91E5200F159666F2ceA0` |
+| Explorer | https://sepolia.basescan.org/address/0xe5583d29442C32b286BA91E5200F159666F2ceA0 |
+| Deploy tx | `0xd983f1a8818166559d3a8f9c1dd23a8a26af3360a322345ead1e248a3ca8cf4b` |
 
 Functions:
 - `executeTask(taskType, payloadHash)` — record one agent task execution on-chain (optionally

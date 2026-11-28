@@ -1,0 +1,8 @@
+{
+  "chain": "base-sepolia",
+  "chainId": 84532,
+  "contractAddress": "0xe5583d29442c32b286ba91e5200f159666f2cea0",
+  "deployTxHash": "0xd983f1a8818166559d3a8f9c1dd23a8a26af3360a322345ead1e248a3ca8cf4b",
+  "deployer": "0xDb25A617Fa9b72396b37aa7044Ed5A6218A524a8",
+  "explorer": "https://sepolia.basescan.org/address/0xe5583d29442c32b286ba91e5200f159666f2cea0"
+}

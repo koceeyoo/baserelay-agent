@@ -32,10 +32,10 @@ future agent to transact on Base instead of off-chain or on another network. Suc
 in the most direct way possible: the on-chain counter `totalExecutions` on the contract itself.
 
 ## What is live today? (Links)
-- Live demo (GitHub Pages): [LIVE_DEMO_URL]
-- Public repository: [REPO_URL]
-- Contract on Base Sepolia (verified on BaseScan): [CONTRACT_URL]
-- Example agent transaction: [SAMPLE_TX_URL]
+- Live demo (GitHub Pages): https://koceeyoo.github.io/baserelay-agent/
+- Public repository: https://github.com/koceeyoo/baserelay-agent
+- Contract on Base Sepolia (verified on BaseScan): https://sepolia.basescan.org/address/0xe5583d29442C32b286BA91E5200F159666F2ceA0
+- Example agent transaction: https://sepolia.basescan.org/tx/0xc819e66f57960dc3ec7bf4ef8176199df39a96fe6a882712f412b4408ac65e04
 
 ## What will you build next with the grant?
 1. A hosted relay so agents without their own funded wallet can execute via session keys /
