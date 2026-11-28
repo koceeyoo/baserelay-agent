@@ -1,0 +1,79 @@
+{
+  "deployments": [
+    {
+      "chainId": 84532,
+      "contractAddress": "0xe5583d29442C32b286BA91E5200F159666F2ceA0",
+      "deployBlock": 64845786,
+      "deployTxHash": "0xd983f1a8818166559d3a8f9c1dd23a8a26af3360a322345ead1e248a3ca8cf4b",
+      "deployer": "0xDb25A617Fa9b72396b37aa7044Ed5A6218A524a8",
+      "explorer": "https://sepolia.basescan.org",
+      "explorerName": "BaseScan",
+      "grantTarget": "Base Builder Grants (Round 3 watch)",
+      "key": "base-sepolia",
+      "label": "Base Sepolia",
+      "nativeSymbol": "ETH",
+      "refUsd": 3200,
+      "rpc": "https://base-sepolia-rpc.publicnode.com"
+    },
+    {
+      "chainId": 97,
+      "contractAddress": "0xe5583d29442c32b286ba91e5200f159666f2cea0",
+      "deployBlock": 145416132,
+      "deployTxHash": "0xa3a3c15ea65cca6441c89a7e9f73087f5ebb20aac17804c5f60c695220a2f0ab",
+      "deployer": "0xDb25A617Fa9b72396b37aa7044Ed5A6218A524a8",
+      "explorer": "https://testnet.bscscan.com",
+      "explorerName": "BscScan",
+      "grantTarget": "BNB Chain Builder Grants",
+      "key": "bsc-testnet",
+      "label": "BNB Chain Testnet",
+      "nativeSymbol": "tBNB",
+      "refUsd": 880,
+      "rpc": "https://bsc-testnet-rpc.publicnode.com"
+    },
+    {
+      "chainId": 5611,
+      "contractAddress": "0xe5583d29442c32b286ba91e5200f159666f2cea0",
+      "deployBlock": 228335932,
+      "deployTxHash": "0xbfb3241afb07e86bd5fba97b349848c37158cd77951534a4bfd1c96d76369a6d",
+      "deployer": "0xDb25A617Fa9b72396b37aa7044Ed5A6218A524a8",
+      "explorer": "https://testnet.opbnbscan.com",
+      "explorerName": "opBNBScan",
+      "grantTarget": "BNB Chain Builder Grants",
+      "key": "opbnb-testnet",
+      "label": "opBNB Testnet",
+      "nativeSymbol": "tBNB",
+      "refUsd": 880,
+      "rpc": "https://opbnb-testnet-rpc.publicnode.com"
+    },
+    {
+      "chainId": 763373,
+      "contractAddress": "0xe5583d29442c32b286ba91e5200f159666f2cea0",
+      "deployBlock": 66889726,
+      "deployTxHash": "0xf6ec6dde857fb1da7f6d1cca5e1a943b10130b9c51ae2434837b7319d71d5a7f",
+      "deployer": "0xDb25A617Fa9b72396b37aa7044Ed5A6218A524a8",
+      "explorer": "https://explorer-sepolia.inkonchain.com",
+      "explorerName": "Ink Explorer",
+      "grantTarget": "Ink Spark Grants",
+      "key": "ink-sepolia",
+      "label": "Ink Sepolia",
+      "nativeSymbol": "ETH",
+      "refUsd": 3200,
+      "rpc": "https://rpc-gel-sepolia.inkonchain.com"
+    },
+    {
+      "chainId": 11142220,
+      "contractAddress": "0xe5583d29442c32b286ba91e5200f159666f2cea0",
+      "deployBlock": 42608672,
+      "deployTxHash": "0x14eec602372f18e2e2bc82d42ce759ccf17ca702afb5ca2cc5b018754fafed28",
+      "deployer": "0xDb25A617Fa9b72396b37aa7044Ed5A6218A524a8",
+      "explorer": "https://celo-sepolia.blockscout.com",
+      "explorerName": "Blockscout",
+      "grantTarget": "Prezenti Grants (Celo Frontier)",
+      "key": "celo-sepolia",
+      "label": "Celo Sepolia",
+      "nativeSymbol": "CELO",
+      "refUsd": 0.4,
+      "rpc": "https://forno.celo-sepolia.celo-testnet.org"
+    }
+  ]
+}
