@@ -41,7 +41,7 @@ MICRO_SETTLEMENT):
 | BNB Chain Testnet | 97 | https://testnet.bscscan.com/address/0xe5583d29442C32b286BA91E5200F159666F2ceA0 | `0xa3a3c15ea65cca6441c89a7e9f73087f5ebb20aac17804c5f60c695220a2f0ab` |
 | Ink Sepolia | 763373 | https://explorer-sepolia.inkonchain.com/address/0xe5583d29442C32b286BA91E5200F159666F2ceA0 | `0xf6ec6dde857fb1da7f6d1cca5e1a943b10130b9c51ae2434837b7319d71d5a7f` |
 | Celo Sepolia | 11142220 | https://celo-sepolia.blockscout.com/address/0xe5583d29442C32b286BA91E5200F159666F2ceA0 | `0x14eec602372f18e2e2bc82d42ce759ccf17ca702afb5ca2cc5b018754fafed28` |
-| opBNB Testnet | 5611 | deployment in progress | — |
+| opBNB Testnet | 5611 | https://testnet.opbnbscan.com/address/0xe5583d29442C32b286BA91E5200F159666F2ceA0 | `0xbfb3241afb07e86bd5fba97b349848c37158cd77951534a4bfd1c96d76369a6d` |
 
 Grant targets: Base Builder Grants · BNB Chain Builder Grants · Ink Spark Grants · Prezenti
 Grants (Celo Frontier).
